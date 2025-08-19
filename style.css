@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding: 0;
+    font-family: sans-serif;
+}
+.hero{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: #000000ec;
+}
+nav{
+    display: flex;
+    background-color: #ffffffec;
+    width: 100%;
+    margin: auto;
+    padding-left:0;
+    align-items: center;
+    justify-content: space-between;
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 5px 20px;
+    margin-left: 50px;
+}
+nav ul li a{
+    padding-left: 50px;
+    text-decoration: none;
+    font-size: 18px;
+    color:  #000000;
+    font-weight:bold;
+    margin-left: 50px;
+    transition: .5s;
+}
+nav ul li a:hover,nav ul li a.active{
+    color:rgb(243, 0, 0);
+}
+.detel{
+    margin-left: 2%;
+    margin-top:13%;
+}
+.detel h1{
+    font-size: 50px;
+    color:rgb(252, 252, 252);
+    margin-bottom: 20px;
+}
+span{
+    color:rgb(255, 255, 255);
+
+}
+.detel p{
+    color: rgb(255, 255, 255);
+    line-height: 22px;
+}
+.detel a{
+    background: rgb(255, 255, 255);
+    padding: 10px 18px;
+    text-decoration: none;
+    font-weight: bold;
+    color:rgb(0, 0, 0);
+    display: inline-block;
+    margin: 30px 0;
+    border-radius: 5px;
+}
+.images{
+    width: 45%;
+    height:80%;
+    position:absolute;
+    bottom:0;
+    right: 100px;
+}
+
+
+.images img{
+    height:100%;
+    position:absolute;
+    left: 50%;
+    bottom:0; 
+    transform:translateX(-50%);
+    transition: bottom 1s, left 1s;
+}
+
+
+.images:hover .bg{
+        bottom: 40px;
+}
+.images:hover .me{
+    left:45%;
+}
+footer {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 20px; 
+  color: #000000;      
+  background: #ffffff; 
+  padding: 20px 0;  
+  text-align: center;
+}
+
+.images3{
+    width: 45%;
+    height: 80%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.images3 img{
+    height: 90%;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    transform: none;
+    transition: bottom 1s, left 1s;
+}
+
+.images3:hover .bg{
+    bottom: 40px;
+}
+
+.images3:hover .me{
+    left: 5%;
+}
+
